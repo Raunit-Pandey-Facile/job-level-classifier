@@ -1,0 +1,9 @@
+streamlit
+pandas
+openpyxl
+duckduckgo-search==5.3.1b1
+beautifulsoup4
+requests
+python-dotenv
+rapidfuzz
+xlsxwriter
